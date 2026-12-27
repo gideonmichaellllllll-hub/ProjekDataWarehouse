@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>IntipAnggaran – Dashboard APBD 2024–2026</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <nav id="nav"></nav>
+    <main>
+      <header>
+        <div id="hdr-greeting">
+          <h1 id="hdr-title">Halo, Mande!</h1>
+          <small id="hdr-sub">Pantau data APBD daerah tahun 2024–2026</small>
+        </div>
+        <div class="admin">
+          <b>M</b>
+          <div>Mande<br><small>Administrator</small></div>
+        </div>
+      </header>
+
+      <div class="f">
+        <select id="u" aria-label="Kategori" title="Pilih kategori APBD (Pendapatan, Pengeluaran, atau Pembiayaan Daerah)"></select>
+        <select id="l" aria-label="Tingkat">
+          <option value="">Semua tingkat</option>
+          <option>Provinsi</option>
+          <option>Kabupaten</option>
+          <option>Kota</option>
+        </select>
+        <select id="y" aria-label="Tahun"></select>
+        <select id="w" aria-label="Wilayah"></select>
+        <select id="j" aria-label="Jenis anggaran"></select>
+        <button id="x" type="button">Atur ulang</button>
+      </div>
+
+      <div id="home">
+        <div class="k" id="k"></div>
+        <div class="g">
+          <section>
+            <h2>Anggaran per tahun</h2>
+            <div id="hy"></div>
+          </section>
+          <section>
+            <h2>Belanja terhadap pendapatan</h2>
+            <div id="ga"></div>
+          </section>
+          <section>
+            <h2>Peringkat anggaran berdasarkan wilayah</h2>
+            <div id="hw"></div>
+          </section>
+          <section>
+            <h2>Anggaran berdasarkan jenis</h2>
+            <div id="hj"></div>
+          </section>
+        </div>
+      </div>
+
+      <div id="page" hidden>
+        <section>
+          <h2 id="pt"></h2>
+          <div id="pc"></div>
+        </section>
+        <section style="margin-top:14px">
+          <h2>Data lengkap</h2>
+          <div class="f">
+            <input id="q" type="search" placeholder="Cari..." aria-label="Cari">
+          </div>
+          <div class="tb-nopad">
+            <table id="t"></table>
+          </div>
+          <div id="pg-bar" class="pg-bar"></div>
+        </section>
+      </div>
+
+      <footer class="ft">
+        <div><strong>IntipAnggaran</strong><span>Sistem monitoring APBD daerah 2024–2026</span></div>
+        <div><strong>© 2026 Kelompok 2 • UAS DW</strong></div>
+      </footer>
+    </main>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="map-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
